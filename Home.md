@@ -8,4 +8,4 @@ Welcome to the wd107b wiki!
 教師 | 陳鍾誠
 學校 | 金門大學
 科系 | 資訊工程系
-專案 |[說明](https://www.youtube.com/watch?v=sW1dKgOK1kQ)
+專案 |[說明](https://github.com/fairy042026/wd107b/blob/master/myproject.md)
